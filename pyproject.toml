@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "power-bi-mcp"
+version = "0.1.0"
+description = "Servidor MCP para integrar asistentes de IA con Power BI"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.9,<2",
+    "msal>=1.30,<2",
+]
+
+[project.scripts]
+power-bi-mcp = "power_bi_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
